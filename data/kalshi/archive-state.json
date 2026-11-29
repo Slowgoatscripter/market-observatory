@@ -3899,6 +3899,7 @@
     "KXEMERGENCYLOU",
     "KXEMERGENCYMIA",
     "KXEMERGENCYNOLA",
+    "KXEMERGENCYPHIL",
     "KXEMERGENCYRAP",
     "KXEMERGENCYSF",
     "KXEMERGENCYSTL",
@@ -5188,6 +5189,7 @@
     "KXGREECEPARLI",
     "KXGREECEPRES",
     "KXGREEKPM",
+    "KXGREEN51",
     "KXGREENDAYMENTION",
     "KXGREENIND",
     "KXGREENLAND",
@@ -5801,6 +5803,7 @@
     "KXISRAEL2ND",
     "KXISRAEL3RD",
     "KXISRAEL4TH",
+    "KXISRAELBLOCMAJ",
     "KXISRAELBLOCMOST",
     "KXISRAELCONF",
     "KXISRAELDEFMIN",
@@ -7444,6 +7447,7 @@
     "KXMOVVANJGOV",
     "KXMOVVAREDISTRICT",
     "KXMOVWISUPREMECOURT",
+    "KXMOWOMEN",
     "KXMPOXCASES",
     "KXMPOXCOUNT",
     "KXMRBEAST100",
@@ -14229,16 +14233,16 @@
     "ZYNBAN"
   ],
   "metrics": {
-    "chunk_bytes": 7268,
+    "chunk_bytes": 614,
     "completed": false,
-    "cumulative_chunk_bytes": 8818420,
-    "cumulative_rows_written": 420151,
-    "elapsed_seconds": 161.857,
-    "events_skipped_by_sampling": 243,
-    "markets_kept": 248,
-    "markets_skipped_by_sampling": 215,
-    "requests_made": 1250,
-    "rows_written": 239,
+    "cumulative_chunk_bytes": 8819034,
+    "cumulative_rows_written": 420155,
+    "elapsed_seconds": 125.046,
+    "events_skipped_by_sampling": 1,
+    "markets_kept": 4,
+    "markets_skipped_by_sampling": 40,
+    "requests_made": 812,
+    "rows_written": 4,
     "stopped_early": "Kalshi HTTP 429 after retries"
   },
   "series": {
@@ -63610,6 +63614,16 @@
         "cursor": ""
       }
     },
+    "KXEMERGENCYPHIL": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXEMERGENCYRAP": {
       "historical": {
         "complete": true,
@@ -81358,6 +81372,16 @@
         "cursor": ""
       }
     },
+    "KXGREEN51": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXGREENDAYMENTION": {
       "historical": {
         "complete": true,
@@ -87995,6 +88019,16 @@
       }
     },
     "KXISRAEL4TH": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXISRAELBLOCMAJ": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -114326,6 +114360,12 @@
         "cursor": ""
       },
       "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXMOWOMEN": {
+      "events": {
         "complete": true,
         "cursor": ""
       }
