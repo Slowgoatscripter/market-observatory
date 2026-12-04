@@ -1435,6 +1435,7 @@
     "KXATTYGENIA",
     "KXATTYGENID",
     "KXATTYGENIL",
+    "KXATTYGENIN",
     "KXATTYGENKS",
     "KXATTYGENMA",
     "KXATTYGENMD",
@@ -4991,6 +4992,7 @@
     "KXGHANAPRES",
     "KXGILLISESPYS",
     "KXGIVINGTUESDAY",
+    "KXGLACIER",
     "KXGLASERMENTION",
     "KXGLASGOWCOUNCIL",
     "KXGLASTONMYSTERY",
@@ -6001,6 +6003,7 @@
     "KXITALYSENATE",
     "KXITASUPERCUP1H",
     "KXITASUPERCUP1HBTTS",
+    "KXITASUPERCUP1HSPREAD",
     "KXITASUPERCUP1HTOTAL",
     "KXITASUPERCUPADVANCE",
     "KXITASUPERCUPFTTS",
@@ -12634,6 +12637,7 @@
     "KXTXERCOTPEAK",
     "KXTXERCOTPEAKD",
     "KXTXGLO",
+    "KXTXH1BFREEZE",
     "KXTXHOUSE",
     "KXTXHOUSEDEM",
     "KXTXHOUSEDEMSEATS",
@@ -12938,6 +12942,7 @@
     "KXUNRIVALEDGAME",
     "KXUNSEC",
     "KXUNTCOACH",
+    "KXUPASSEMBLY",
     "KXUPENNAPPS",
     "KXUPONLY",
     "KXUPPERAUSTRIA",
@@ -13041,6 +13046,7 @@
     "KXUSDPHPAW",
     "KXUSDPLN15M",
     "KXUSDPLNAM",
+    "KXUSDPLNAW",
     "KXUSDQ",
     "KXUSDRESERVE",
     "KXUSDRUBMAX",
@@ -14646,16 +14652,16 @@
     "ZYNBAN"
   ],
   "metrics": {
-    "chunk_bytes": 97489,
+    "chunk_bytes": 60532,
     "completed": false,
-    "cumulative_chunk_bytes": 9138171,
-    "cumulative_rows_written": 434445,
-    "elapsed_seconds": 1258.961,
-    "events_skipped_by_sampling": 18553,
-    "markets_kept": 4087,
-    "markets_skipped_by_sampling": 413,
-    "requests_made": 7720,
-    "rows_written": 3999,
+    "cumulative_chunk_bytes": 9198703,
+    "cumulative_rows_written": 438446,
+    "elapsed_seconds": 1197.468,
+    "events_skipped_by_sampling": 0,
+    "markets_kept": 4001,
+    "markets_skipped_by_sampling": 0,
+    "requests_made": 8283,
+    "rows_written": 4001,
     "stopped_early": "Kalshi HTTP 429 after retries"
   },
   "series": {
@@ -32118,6 +32124,16 @@
       }
     },
     "KXATTYGENIL": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXATTYGENIN": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -81459,6 +81475,16 @@
         "cursor": ""
       }
     },
+    "KXGLACIER": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXGLASERMENTION": {
       "historical": {
         "complete": true,
@@ -92144,6 +92170,12 @@
       }
     },
     "KXITASUPERCUP1HBTTS": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXITASUPERCUP1HSPREAD": {
       "events": {
         "complete": true,
         "cursor": ""
@@ -178573,6 +178605,16 @@
         "cursor": ""
       }
     },
+    "KXTXH1BFREEZE": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXTXHOUSE": {
       "historical": {
         "complete": true,
@@ -182011,6 +182053,16 @@
         "cursor": ""
       }
     },
+    "KXUPASSEMBLY": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXUPENNAPPS": {
       "historical": {
         "complete": true,
@@ -182797,6 +182849,12 @@
         "cursor": ""
       }
     },
+    "KXUSDJPY": {
+      "historical": {
+        "complete": false,
+        "cursor": "CgwIzLb6xQYQoLzejAMSG0tYVVNESlBZLTI1U0VQMDkxMC1CMTQ3LjEyNQ"
+      }
+    },
     "KXUSDJPY15M": {
       "historical": {
         "complete": true,
@@ -183362,6 +183420,16 @@
       }
     },
     "KXUSDPLNAM": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXUSDPLNAW": {
       "historical": {
         "complete": true,
         "cursor": ""
