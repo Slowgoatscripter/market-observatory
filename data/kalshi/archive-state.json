@@ -5743,6 +5743,7 @@
     "KXHOUSEADJOURN",
     "KXHOUSEBILL",
     "KXHOUSEBILLS",
+    "KXHOUSEDEMLEADER",
     "KXHOUSEDEMLEADRUN",
     "KXHOUSEEPSTEIN",
     "KXHOUSEEPSTEIN2",
@@ -5870,6 +5871,7 @@
     "KXIAEAIRANAGREEMENT",
     "KXIAETHANOL",
     "KXIAFARMLAND",
+    "KXIAMEDICAIDEND",
     "KXIAN",
     "KXIAPRIMARY",
     "KXIASENATE",
@@ -10708,6 +10710,7 @@
     "KXROMENSDOUBLES",
     "KXROML1ADVANCE",
     "KXROML1BTTS",
+    "KXROML1GAME",
     "KXROML1SPREAD",
     "KXROML1TOTAL",
     "KXROMLNBMGAME",
@@ -13391,6 +13394,7 @@
     "KXUSDEBT",
     "KXUSDEBTMON",
     "KXUSDHKDAD",
+    "KXUSDHKDAW",
     "KXUSDHUF15M",
     "KXUSDHUFAM",
     "KXUSDIDRAD",
@@ -15076,16 +15080,16 @@
     "ZYNBAN"
   ],
   "metrics": {
-    "chunk_bytes": 39876,
+    "chunk_bytes": 260,
     "completed": false,
-    "cumulative_chunk_bytes": 9435987,
+    "cumulative_chunk_bytes": 9436247,
     "cumulative_rows_written": 449820,
-    "elapsed_seconds": 1063.779,
-    "events_skipped_by_sampling": 4679,
-    "markets_kept": 2479,
-    "markets_skipped_by_sampling": 208,
-    "requests_made": 6850,
-    "rows_written": 2441,
+    "elapsed_seconds": 111.845,
+    "events_skipped_by_sampling": 56,
+    "markets_kept": 0,
+    "markets_skipped_by_sampling": 4,
+    "requests_made": 692,
+    "rows_written": 0,
     "stopped_early": "Kalshi HTTP 429 after retries"
   },
   "series": {
@@ -89793,6 +89797,16 @@
         "cursor": ""
       }
     },
+    "KXHOUSEDEMLEADER": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXHOUSEDEMLEADRUN": {
       "historical": {
         "complete": true,
@@ -91516,6 +91530,16 @@
       }
     },
     "KXIAFARMLAND": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXIAMEDICAIDEND": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -155427,6 +155451,12 @@
         "cursor": ""
       }
     },
+    "KXROML1GAME": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXROML1SPREAD": {
       "events": {
         "complete": true,
@@ -187560,6 +187590,16 @@
       }
     },
     "KXUSDHKDAD": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXUSDHKDAW": {
       "historical": {
         "complete": true,
         "cursor": ""
