@@ -1653,6 +1653,7 @@
     "KXBACHELORETTEMENTION",
     "KXBACHELOROPEN",
     "KXBADWUR",
+    "KXBAEPS",
     "KXBAFTAACTO",
     "KXBAFTAACTR",
     "KXBAFTAASPLAY",
@@ -3036,6 +3037,7 @@
     "KXCOPADELREYSPREAD",
     "KXCOPADELREYTOTAL",
     "KXCOPADOBRASIL",
+    "KXCOPADOBRASIL1H",
     "KXCOPADOBRASIL1HBTTS",
     "KXCOPADOBRASIL1HSPREAD",
     "KXCOPADOBRASIL1HTOTAL",
@@ -9693,6 +9695,7 @@
     "KXNVHOMEPRICE",
     "KXNVIDIAGROQFINE",
     "KXNVLTGOV",
+    "KXNVMINWAGE",
     "KXNVPAIDLEAVE",
     "KXNVTREASR",
     "KXNVVISIT",
@@ -13277,6 +13280,7 @@
     "KXTX18D",
     "KXTX18SPECIAL",
     "KXTX18SPECIALTURNOUT",
+    "KXTX21R",
     "KXTX23R",
     "KXTX23SPECIALDATE",
     "KXTX28D",
@@ -15414,16 +15418,16 @@
     "ZYNBAN"
   ],
   "metrics": {
-    "chunk_bytes": 5728,
+    "chunk_bytes": 30773,
     "completed": false,
-    "cumulative_chunk_bytes": 9768260,
-    "cumulative_rows_written": 461153,
-    "elapsed_seconds": 212.922,
-    "events_skipped_by_sampling": 1478,
-    "markets_kept": 216,
+    "cumulative_chunk_bytes": 9799033,
+    "cumulative_rows_written": 462169,
+    "elapsed_seconds": 458.432,
+    "events_skipped_by_sampling": 27,
+    "markets_kept": 1016,
     "markets_skipped_by_sampling": 0,
-    "requests_made": 1053,
-    "rows_written": 203,
+    "requests_made": 3580,
+    "rows_written": 1016,
     "stopped_early": "Kalshi HTTP 429 after retries"
   },
   "series": {
@@ -35119,6 +35123,16 @@
         "cursor": ""
       }
     },
+    "KXBAEPS": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXBAFTAACTO": {
       "historical": {
         "complete": true,
@@ -52119,6 +52133,34 @@
       "events": {
         "complete": true,
         "cursor": ""
+      }
+    },
+    "KXCOPADOBRASIL1H": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      },
+      "selected_events": {
+        "KXCOPADOBRASIL1H-26AUG05CRUCHA": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
+        "KXCOPADOBRASIL1H-26AUG26PALSAN": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        }
       }
     },
     "KXCOPADOBRASIL1HBTTS": {
@@ -90167,6 +90209,12 @@
       "live": {
         "complete": true,
         "cursor": ""
+      }
+    },
+    "KXHIGHLAX": {
+      "historical": {
+        "complete": false,
+        "cursor": "CgwIm9q8zwYQuO34gwESF0tYSElHSExBWC0yNkFQUjI4LUI2OC41"
       }
     },
     "KXHIGHMIA": {
@@ -145541,6 +145589,16 @@
         "cursor": ""
       }
     },
+    "KXNVMINWAGE": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXNVPAIDLEAVE": {
       "historical": {
         "complete": true,
@@ -186426,6 +186484,16 @@
       }
     },
     "KXTX18SPECIALTURNOUT": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXTX21R": {
       "historical": {
         "complete": true,
         "cursor": ""
