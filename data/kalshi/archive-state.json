@@ -725,6 +725,7 @@
     "KXAAAGASDVA",
     "KXAAAGASDVT",
     "KXAAAGASDWA",
+    "KXAAAGASDWI",
     "KXAAAGASDWV",
     "KXAAAGASDWY",
     "KXAAAGASED",
@@ -986,6 +987,7 @@
     "KXAIKILLSWITCH",
     "KXAILABDIS",
     "KXAILEGISLATION",
+    "KXAILIABILITY",
     "KXAILIMITSUSCHINA",
     "KXAIMANU",
     "KXAIMILLENNIUM",
@@ -3553,6 +3555,7 @@
     "KXDIESELD",
     "KXDIESELELECT",
     "KXDIESELEXPORTBAN",
+    "KXDIESELMAXY",
     "KXDIESELMINY",
     "KXDIESELMON",
     "KXDIESELW",
@@ -8672,6 +8675,7 @@
     "KXNCAAFCFPDDSFQUAL",
     "KXNCAAFCFPEXPAND",
     "KXNCAAFCFPPOLL",
+    "KXNCAAFCFPUPSET",
     "KXNCAAFCOACHLEAVE",
     "KXNCAAFCOACHOUT",
     "KXNCAAFCONF",
@@ -9459,6 +9463,7 @@
     "KXNFLSUPDRAFTPICK",
     "KXNFLSZNRECORD",
     "KXNFLT100",
+    "KXNFLT100TOP",
     "KXNFLTD",
     "KXNFLTDPROT",
     "KXNFLTEAM1POS",
@@ -10711,6 +10716,7 @@
     "KXRAIND",
     "KXRAINDALM",
     "KXRAINDAUS",
+    "KXRAINDAYSLAX",
     "KXRAINDBOS",
     "KXRAINDC",
     "KXRAINDCHI",
@@ -11454,6 +11460,7 @@
     "KXSCOURT",
     "KXSCPORTTEU",
     "KXSCPRIMARY",
+    "KXSCREWWORMCOUNT",
     "KXSCRGOVADVANCE",
     "KXSCRSENS",
     "KXSCRSENS1REXACT",
@@ -14324,6 +14331,7 @@
     "KXWASUPREME5",
     "KXWATSONRNC",
     "KXWATTERSMENTION",
+    "KXWAVE44091",
     "KXWAYMO",
     "KXWAYMOCITIES",
     "KXWAYMOCITY",
@@ -15539,16 +15547,16 @@
     "ZYNBAN"
   ],
   "metrics": {
-    "chunk_bytes": 36714,
+    "chunk_bytes": 23532,
     "completed": false,
-    "cumulative_chunk_bytes": 9890559,
-    "cumulative_rows_written": 466887,
-    "elapsed_seconds": 490.49,
-    "events_skipped_by_sampling": 166,
-    "markets_kept": 1651,
-    "markets_skipped_by_sampling": 45,
-    "requests_made": 3566,
-    "rows_written": 1611,
+    "cumulative_chunk_bytes": 9914091,
+    "cumulative_rows_written": 467754,
+    "elapsed_seconds": 392.641,
+    "events_skipped_by_sampling": 5,
+    "markets_kept": 867,
+    "markets_skipped_by_sampling": 1469,
+    "requests_made": 2527,
+    "rows_written": 867,
     "stopped_early": "Kalshi HTTP 429 after retries"
   },
   "series": {
@@ -22920,6 +22928,16 @@
         "cursor": ""
       }
     },
+    "KXAAAGASDWI": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXAAAGASDWV": {
       "historical": {
         "complete": true,
@@ -25535,6 +25553,16 @@
       }
     },
     "KXAILEGISLATION": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXAILIABILITY": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -41208,6 +41236,12 @@
       "live": {
         "complete": true,
         "cursor": ""
+      }
+    },
+    "KXBRENTD": {
+      "historical": {
+        "complete": false,
+        "cursor": "CgwI7Lij0wYQgLTilgMSGUtYQlJFTlRELTI2SlVMMjgxNy1UODAuNTA"
       }
     },
     "KXBRENTMON": {
@@ -60705,6 +60739,16 @@
       }
     },
     "KXDIESELEXPORTBAN": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXDIESELMAXY": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -132046,6 +132090,12 @@
         "cursor": ""
       }
     },
+    "KXNCAAFCFPUPSET": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXNCAAFCOACHLEAVE": {
       "events": {
         "complete": true,
@@ -142121,6 +142171,12 @@
       }
     },
     "KXNFLT100": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXNFLT100TOP": {
       "events": {
         "complete": true,
         "cursor": ""
@@ -156070,6 +156126,16 @@
         "cursor": ""
       }
     },
+    "KXRAINDAYSLAX": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXRAINDBOS": {
       "historical": {
         "complete": true,
@@ -163539,6 +163605,16 @@
       }
     },
     "KXSCPRIMARY": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXSCREWWORMCOUNT": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -198243,6 +198319,16 @@
       }
     },
     "KXWATTERSMENTION": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWAVE44091": {
       "historical": {
         "complete": true,
         "cursor": ""
