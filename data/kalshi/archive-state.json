@@ -8268,6 +8268,7 @@
     "KXNASCARAUTOPARTSSERIES",
     "KXNASCARBIGGESTMOVER",
     "KXNASCARCHALLENGE",
+    "KXNASCARCUP",
     "KXNASCARCUPCHAMP",
     "KXNASCARCUPSEASON",
     "KXNASCARCUPSERIES",
@@ -8475,6 +8476,7 @@
     "KXNBANEXTCOACH",
     "KXNBANEXTCONTRACT",
     "KXNBANEXTGOVERNOR",
+    "KXNBANEXTTEAM",
     "KXNBANEXTTEAMCONF",
     "KXNBANEXTTEAMOUTLET",
     "KXNBANHL",
@@ -9329,6 +9331,7 @@
     "KXNFLFFTOP",
     "KXNFLFFWEEKLEAD",
     "KXNFLFFWEEKTOP",
+    "KXNFLFG",
     "KXNFLFIRSTPICK",
     "KXNFLFIRSTSTART",
     "KXNFLFIRSTTD",
@@ -9847,6 +9850,7 @@
     "KXNYCMAYORPERSON",
     "KXNYCMAYORTHIRDPLACE",
     "KXNYCMDEBMENTION",
+    "KXNYCMINWAGE",
     "KXNYCORP",
     "KXNYCPROPERTYTAX",
     "KXNYCRENTFREEZE",
@@ -11776,6 +11780,7 @@
     "KXSILVERYEAR",
     "KXSIMIAMI",
     "KXSIMIVALLEYMAYOR",
+    "KXSIMSEKOUT",
     "KXSINALOAGOV",
     "KXSINGHSEAT",
     "KXSINNERFINISH",
@@ -14400,6 +14405,7 @@
     "KXWCFIRSTSONG",
     "KXWCFREEKICKGOAL",
     "KXWCFTTS",
+    "KXWCFURTHESTADVANCING",
     "KXWCGAME",
     "KXWCGAMEGOALS",
     "KXWCGBOOTGOALS",
@@ -15547,16 +15553,16 @@
     "ZYNBAN"
   ],
   "metrics": {
-    "chunk_bytes": 23532,
+    "chunk_bytes": 1854,
     "completed": false,
-    "cumulative_chunk_bytes": 9914091,
-    "cumulative_rows_written": 467754,
-    "elapsed_seconds": 392.641,
-    "events_skipped_by_sampling": 5,
-    "markets_kept": 867,
-    "markets_skipped_by_sampling": 1469,
-    "requests_made": 2527,
-    "rows_written": 867,
+    "cumulative_chunk_bytes": 9915945,
+    "cumulative_rows_written": 467794,
+    "elapsed_seconds": 238.803,
+    "events_skipped_by_sampling": 271,
+    "markets_kept": 40,
+    "markets_skipped_by_sampling": 0,
+    "requests_made": 1810,
+    "rows_written": 40,
     "stopped_early": "Kalshi HTTP 429 after retries"
   },
   "series": {
@@ -125884,6 +125890,12 @@
         "cursor": ""
       }
     },
+    "KXNASCARCUP": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXNASCARCUPCHAMP": {
       "events": {
         "complete": true,
@@ -128435,6 +128447,12 @@
       }
     },
     "KXNBANEXTGOVERNOR": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXNBANEXTTEAM": {
       "events": {
         "complete": true,
         "cursor": ""
@@ -140652,6 +140670,74 @@
         }
       }
     },
+    "KXNFLFG": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      },
+      "selected_events": {
+        "KXNFLFG-26DEC20BALPIT": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
+        "KXNFLFG-26NOV01ARIDAL": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
+        "KXNFLFG-26OCT18NYJNE": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
+        "KXNFLFG-26SEP13BALIND": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
+        "KXNFLFG-26SEP13GBMIN": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
+        "KXNFLFG-26SEP13NODET": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        }
+      }
+    },
     "KXNFLFIRSTPICK": {
       "events": {
         "complete": true,
@@ -147197,6 +147283,16 @@
       }
     },
     "KXNYCMDEBMENTION": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXNYCMINWAGE": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -167279,6 +167375,16 @@
       }
     },
     "KXSIMIVALLEYMAYOR": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXSIMSEKOUT": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -199020,6 +199126,12 @@
             "cursor": ""
           }
         }
+      }
+    },
+    "KXWCFURTHESTADVANCING": {
+      "events": {
+        "complete": true,
+        "cursor": ""
       }
     },
     "KXWCGAME": {
