@@ -2575,6 +2575,7 @@
     "KXCAPEVERDEPRES1R",
     "KXCAPGAIN",
     "KXCAPGAINDOWN",
+    "KXCAPGAININDEX",
     "KXCAPITALMOVESK",
     "KXCAPMLEAVE",
     "KXCAPRIMARY",
@@ -10196,6 +10197,7 @@
     "KXNYCBOROUGHWINSTAT",
     "KXNYCBRONXPRES",
     "KXNYCCARRIAGE",
+    "KXNYCCARRIAGECOURT",
     "KXNYCCBDENTRY",
     "KXNYCCHILDCARE",
     "KXNYCCORPORATETAX",
@@ -12709,6 +12711,7 @@
     "KXSSCOLA",
     "KXSSDELAY",
     "KXSSHIELDMATCH",
+    "KXSSTAX",
     "KXSTABLECOIN",
     "KXSTABLECOINGENIUS",
     "KXSTABLETOTAL",
@@ -16150,16 +16153,16 @@
     "ZYNBAN"
   ],
   "metrics": {
-    "chunk_bytes": 28264,
+    "chunk_bytes": 260,
     "completed": false,
-    "cumulative_chunk_bytes": 10103264,
+    "cumulative_chunk_bytes": 10103524,
     "cumulative_rows_written": 477381,
-    "elapsed_seconds": 713.431,
-    "events_skipped_by_sampling": 510,
-    "markets_kept": 1751,
-    "markets_skipped_by_sampling": 2875,
-    "requests_made": 4386,
-    "rows_written": 1707,
+    "elapsed_seconds": 130.586,
+    "events_skipped_by_sampling": 0,
+    "markets_kept": 0,
+    "markets_skipped_by_sampling": 0,
+    "requests_made": 1062,
+    "rows_written": 0,
     "stopped_early": "Kalshi HTTP 429 after retries"
   },
   "series": {
@@ -48124,6 +48127,16 @@
       }
     },
     "KXCAPGAINDOWN": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXCAPGAININDEX": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -151703,6 +151716,16 @@
         "cursor": ""
       }
     },
+    "KXNYCCARRIAGECOURT": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXNYCCBDENTRY": {
       "historical": {
         "complete": true,
@@ -179005,6 +179028,16 @@
     },
     "KXSSHIELDMATCH": {
       "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXSSTAX": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
         "complete": true,
         "cursor": ""
       }
