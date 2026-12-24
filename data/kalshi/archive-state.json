@@ -14994,11 +14994,13 @@
     "KXVOTETARIFFS",
     "KXVOTETULSI",
     "KXVOTINGBILL",
+    "KXVOUGHTCOUNT",
     "KXVPBREAKS",
     "KXVPRESNOMD",
     "KXVPRESNOMR",
     "KXVPRESPERSON",
     "KXVRASCOTUSVOTE",
+    "KXVREV",
     "KXVSANGLES",
     "KXVSFANTASYBRA",
     "KXVSXY",
@@ -15011,6 +15013,7 @@
     "KXVTGOVOUTRIGHT",
     "KXVTMAPLE",
     "KXVTMILK",
+    "KXVTPERMITS",
     "KXVTPRIMARY",
     "KXVTSTATEHOME",
     "KXVTSTATELEG",
@@ -15019,6 +15022,7 @@
     "KXVZA",
     "KXVZEPS",
     "KXVZMENTION",
+    "KXVZREV",
     "KXWA4PRIMARY",
     "KXWA4R",
     "KXWAAEROEMP",
@@ -15055,17 +15059,37 @@
     "KXWARSHNOM",
     "KXWARSHOUT",
     "KXWASDESTATCORN",
+    "KXWASHUAPPS",
+    "KXWASHURATE",
     "KXWASTATEHOME",
     "KXWASTATELEG",
     "KXWASUPREME3",
     "KXWASUPREME5",
+    "KXWATECHEMP",
     "KXWATSONRNC",
     "KXWATTERSMENTION",
     "KXWAUSEDF",
+    "KXWAUSEDHMC",
+    "KXWAUSEDTM",
+    "KXWAVE41025",
+    "KXWAVE41115",
+    "KXWAVE41117",
+    "KXWAVE42099",
+    "KXWAVE44065",
     "KXWAVE44091",
+    "KXWAVE44097",
+    "KXWAVE46029",
+    "KXWAVE46237",
     "KXWAVE46254",
     "KXWAVE51201",
+    "KXWAVEBARNEGAT",
+    "KXWAVEBLOCKISLAND",
+    "KXWAVECOLUMBIABAR",
     "KXWAVEDIAMONDSHOALS",
+    "KXWAVENYHARBOR",
+    "KXWAVERINCON",
+    "KXWAVESCRIPPS",
+    "KXWAVESFBAR",
     "KXWAVESTAUGUSTINE",
     "KXWAVESTPETE",
     "KXWAVEWAIMEA",
@@ -15074,7 +15098,9 @@
     "KXWAYMOCITY",
     "KXWAYMOCITYLV",
     "KXWAYMOFREEWAY",
+    "KXWAYMOFREEWAYSTATE",
     "KXWAYMOLEAVELA",
+    "KXWBBALLTEAMUSA",
     "KXWBCBANTAMWEIGHTTITLE",
     "KXWBCCRUISERWEIGHTTITLE",
     "KXWBCF5",
@@ -15087,6 +15113,8 @@
     "KXWBCGROUPQUAL",
     "KXWBCHEAVYWEIGHTTITLE",
     "KXWBCHIT",
+    "KXWBCHR",
+    "KXWBCKS",
     "KXWBCLIGHTWEIGHTTITLE",
     "KXWBCMENTION",
     "KXWBCMIDDLEWEIGHTTITLE",
@@ -15098,9 +15126,11 @@
     "KXWBCTOTAL",
     "KXWBCWELTERWEIGHTTITLE",
     "KXWC",
+    "KXWC1H",
     "KXWC1HBTTS",
     "KXWC1HSCORE",
     "KXWC1HSPREAD",
+    "KXWC1HTOTAL",
     "KXWC1STTIMEWIN",
     "KXWC2H",
     "KXWC2HBTTS",
@@ -15146,10 +15176,12 @@
     "KXWCGOALCOMBO",
     "KXWCGOALCOUNT",
     "KXWCGOALEVERYGAME",
+    "KXWCGOALIEGOAL",
     "KXWCGOALIEPEN",
     "KXWCGOALLEADER",
     "KXWCGOALRECORD",
     "KXWCGOALSALLOWED",
+    "KXWCGOALSTREAK",
     "KXWCGOLDENBOOTCLEAT",
     "KXWCGROUPBOTTOM",
     "KXWCGROUPGOALS",
@@ -15171,6 +15203,8 @@
     "KXWCKOPENALTIES",
     "KXWCLOCATION",
     "KXWCLONGESTPEN",
+    "KXWCMATCHUP",
+    "KXWCMBAPPEGOALLEADER",
     "KXWCMENTION",
     "KXWCMESSIMBAPPE",
     "KXWCMESSIRONALDO",
@@ -15183,6 +15217,7 @@
     "KXWCOLIMPICO",
     "KXWCPI-RU",
     "KXWCPI-TR",
+    "KXWCPLAY",
     "KXWCPLAYERGOALS",
     "KXWCPREPACK",
     "KXWCPRICE",
@@ -15194,6 +15229,7 @@
     "KXWCSCORE",
     "KXWCSCOREET",
     "KXWCSHOT",
+    "KXWCSOA",
     "KXWCSOG",
     "KXWCSONG",
     "KXWCSPREAD",
@@ -15218,6 +15254,7 @@
     "KXWCTTSF",
     "KXWCUPSONG",
     "KXWCUSAOPPONENT",
+    "KXWCVIEWERSHIP",
     "KXWCW",
     "KXWCWINGROUP",
     "KXWCWINMARGIN",
@@ -15240,12 +15277,14 @@
     "KXWEEKHTPHX",
     "KXWEEKND",
     "KXWEEKSNUM1",
+    "KXWEEKSNUM200",
     "KXWEFMENTION",
     "KXWEFTWEETS",
     "KXWEIGHTDRUGS",
     "KXWEIGHTDRUGSQ",
     "KXWEISSENHAUS",
     "KXWELLEPS",
+    "KXWELLREV",
     "KXWEN",
     "KXWENA",
     "KXWENBACONATOR",
@@ -15261,7 +15300,12 @@
     "KXWFIBASPREAD",
     "KXWFIBATOTAL",
     "KXWFIBAWC",
+    "KXWGA",
+    "KXWGLG",
+    "KXWGLGGAME",
+    "KXWH",
     "KXWHA",
+    "KXWHATIWANT",
     "KXWHATSAPPAPP",
     "KXWHATSONSTAGEBNP",
     "KXWHATSONSTAGEBPIAM",
@@ -15278,7 +15322,13 @@
     "KXWHEATD",
     "KXWHEATMON",
     "KXWHEATW",
+    "KXWHENGOLD",
+    "KXWHENGOLDHIT",
+    "KXWHENPYTHWTI",
+    "KXWHENSILVER",
+    "KXWHENSILVERHIT",
     "KXWHENWTI",
+    "KXWHENWTIHIT",
     "KXWHIPAWARD",
     "KXWHISTLERCLOSE",
     "KXWHISTLEROPEN",
@@ -15294,6 +15344,8 @@
     "KXWHPRESSBRIEFING",
     "KXWHPRESSMOVE",
     "KXWHPRESSSPEAKER",
+    "KXWHR",
+    "KXWHRLAST",
     "KXWHRTOP5",
     "KXWHUNDREDMATCH",
     "KXWHVISIT",
@@ -15306,28 +15358,40 @@
     "KXWIDGOVRECOUNT",
     "KXWIKIARTICLE",
     "KXWIKIMEDIA",
+    "KXWILCOJUDGE",
     "KXWILDCATCLOSE",
     "KXWILDSHT",
     "KXWILLIAMSNYFEDOUT",
     "KXWIMARIJUANA",
     "KXWIMEDICAIDEXP",
+    "KXWIMFGEMP",
     "KXWIMILK",
     "KXWIMINWAGE",
     "KXWIMMEN",
     "KXWIMWOMEN",
     "KXWINDSORWEST",
+    "KXWINDSPEEDBOS",
+    "KXWINDSPEEDCHI",
     "KXWINDSPEEDNYC",
     "KXWINDSPEEDSFO",
+    "KXWING",
     "KXWINGA",
+    "KXWINNIPEGCENTRE",
     "KXWINNIPEGMAYOR",
     "KXWINSTREAKHOUMLB10",
     "KXWINSTREAKMANU",
+    "KXWINSTREAKOKC",
+    "KXWINTERPARKCLOSE",
     "KXWINTERPARKOPEN",
+    "KXWIPRIMARY",
     "KXWIRTWREPEAL",
+    "KXWISCOGOP",
     "KXWISCOTUS",
     "KXWISCOTUSMOV",
     "KXWISOSNOMR",
+    "KXWISTATEHOME",
     "KXWISTATELEG",
+    "KXWISUPRTURNOUT",
     "KXWITHDRAW",
     "KXWITKOFFRUSSIA",
     "KXWITKOFFVISITQATAR",
@@ -15347,9 +15411,11 @@
     "KXWMARMAD1SEED",
     "KXWMARMADROUND",
     "KXWMARMADSEED",
+    "KXWMENSINGLES",
     "KXWMT",
     "KXWMTA",
     "KXWMTCC",
+    "KXWMTCCD",
     "KXWMTEPS",
     "KXWMTFT",
     "KXWMTMENTION",
@@ -15378,6 +15444,7 @@
     "KXWNBA3QTOTAL",
     "KXWNBA3QWINNER",
     "KXWNBA40PTS",
+    "KXWNBA4QSPREAD",
     "KXWNBA4QTOTAL",
     "KXWNBA4QWINNER",
     "KXWNBA6POY",
@@ -15400,6 +15467,7 @@
     "KXWNBADRAFT3",
     "KXWNBADRAFT4",
     "KXWNBADRAFT5",
+    "KXWNBADRAFTPICK",
     "KXWNBADRAFTTOP3",
     "KXWNBADRAFTTOP5",
     "KXWNBADUNK",
@@ -15418,6 +15486,7 @@
     "KXWNBAMENTION",
     "KXWNBAMIMP",
     "KXWNBAMVP",
+    "KXWNBANEXTCOACH",
     "KXWNBANEXTCOMMISH",
     "KXWNBANEXTTEAM",
     "KXWNBAOT",
@@ -15444,10 +15513,13 @@
     "KXWNBATOTAL",
     "KXWNBATRADE",
     "KXWNBAWEST",
+    "KXWNBAWEST1",
     "KXWNBAWINS",
     "KXWNBAWORSTREC",
+    "KXWNBLGAME",
     "KXWO",
     "KXWO-ALPSKI",
+    "KXWO-BIATH",
     "KXWO-BOB",
     "KXWO-BRONZE",
     "KXWO-CURL",
@@ -15471,6 +15543,7 @@
     "KXWO-XC",
     "KXWOALPSKI",
     "KXWOBIATH",
+    "KXWOBOB",
     "KXWOCURL",
     "KXWOCURLGAME",
     "KXWODIMATCH",
@@ -15494,6 +15567,8 @@
     "KXWORDOFTHEYEAR",
     "KXWORLDCHESSDRAWS",
     "KXWORLDCHESSMATCH",
+    "KXWORLDCHESSSPREAD",
+    "KXWORLDCHESSTIEBREAK",
     "KXWORLDCUPHALFTIME",
     "KXWORLDNEWSMENTION",
     "KXWORLDSMVP",
@@ -15510,11 +15585,14 @@
     "KXWPL",
     "KXWPLGAME",
     "KXWPMOTY",
+    "KXWRAPPEDGLOBAL",
+    "KXWRAPPEDUS",
     "KXWRECSS",
     "KXWRESTLING",
     "KXWRESTLINGMATCH",
     "KXWRIGHTCOUNT",
     "KXWSAL",
+    "KXWSBLGAME",
     "KXWSESBLGAME",
     "KXWSM",
     "KXWSMA",
@@ -15532,10 +15610,12 @@
     "KXWTABLETENNISMATCH",
     "KXWTACHALLENGERMATCH",
     "KXWTACHALLENGERSETWINNER",
+    "KXWTACOMPETE",
     "KXWTADDF",
     "KXWTADOUBLES",
     "KXWTAEXACTMATCH",
     "KXWTAFINALS",
+    "KXWTAFINALSQUAL",
     "KXWTAGAME",
     "KXWTAGRANDSLAM",
     "KXWTAGTOTAL",
@@ -15554,15 +15634,18 @@
     "KXWTAX",
     "KXWTESTMATCH",
     "KXWTGLCHAMPION",
+    "KXWTGLMATCH",
     "KXWTI",
     "KXWTI15M",
     "KXWTIDIRY",
     "KXWTIE",
     "KXWTIEU",
     "KXWTIH",
+    "KXWTIHIGHM",
     "KXWTIHIGHY",
     "KXWTIHIT",
     "KXWTILOWM",
+    "KXWTILOWY",
     "KXWTIMAX",
     "KXWTIMAXM",
     "KXWTIMIN",
@@ -15570,6 +15653,7 @@
     "KXWTIMONTHLY",
     "KXWTITHRESHOLD",
     "KXWTIVSBRENT",
+    "KXWTIW",
     "KXWTIWHEN",
     "KXWTO",
     "KXWTTMATCH",
@@ -15586,7 +15670,10 @@
     "KXWWOMENSINGLES",
     "KXWYCOAL",
     "KXWYPRIMARY",
+    "KXWYSTATEHOME",
+    "KXWYSTATELEG",
     "KXWYSUPREMECOURT",
+    "KXWYUNEMPLOW",
     "KXXAIADOPT",
     "KXXAIGAME",
     "KXXAIREASON",
@@ -15596,8 +15683,10 @@
     "KXXBANNEDRDT",
     "KXXCEOCHANGE",
     "KXXFLARE",
+    "KXXIAICEOMEET",
     "KXXIAOMISHARE",
     "KXXILEAVEUS",
+    "KXXINDIA",
     "KXXISUCCESSOR",
     "KXXITAIWAN",
     "KXXIUSA",
@@ -15616,10 +15705,13 @@
     "KXXRP",
     "KXXRP15M",
     "KXXRPATH",
+    "KXXRPD",
     "KXXRPMAXATH",
+    "KXXRPMAXH",
     "KXXRPMAXM",
     "KXXRPMAXMON",
     "KXXRPMAXY",
+    "KXXRPMINH",
     "KXXRPMINMON",
     "KXXRPMINY",
     "KXXRPY",
@@ -15630,19 +15722,24 @@
     "KXYANGMILLS",
     "KXYASHARCOUNT",
     "KXYCAITOGETHER",
+    "KXYEARLOWATL",
     "KXYEARLOWBOS",
     "KXYEARLOWCHI",
+    "KXYEARLOWDC",
     "KXYEARLOWDEN",
     "KXYEARLOWDFW",
     "KXYEARLOWMSP",
     "KXYEARLOWNYC",
+    "KXYEARLOWOKC",
     "KXYEARLOWPHL",
     "KXYELLVISITS",
     "KXYESILGOZOUT",
     "KXYINVERT",
     "KXYOKOHAMAMAYOR",
     "KXYORKSIMCOEBY",
+    "KXYORKTONBY",
     "KXYOSEMITEEXCHANGE",
+    "KXYOU",
     "KXYOUA",
     "KXYOUTHUN",
     "KXYOUTUBESUBS",
@@ -15680,6 +15777,7 @@
     "KXZACHARIABRIEFING",
     "KXZACHARIAMENTION",
     "KXZACHARIANEXTBRIEF",
+    "KXZACHARIAOUT",
     "KXZACHARIAROLE",
     "KXZACKPOLANSKIOUT",
     "KXZAISHARE",
@@ -15700,16 +15798,19 @@
     "KXZECMINMON",
     "KXZECMINY",
     "KXZECY",
+    "KXZELDINCOUNT",
     "KXZELENSKYNETANYAHU",
     "KXZELENSKYPUTIN",
     "KXZELENSKYRUSSIA",
     "KXZELENSKYYMENTION",
     "KXZELENSKYYOUT",
     "KXZELENSKYYPUTINMEET",
+    "KXZELENSKYYRESIGN",
     "KXZERORATE",
     "KXZETA",
     "KXZETAA",
     "KXZIDESAMTINIB",
+    "KXZINIANNOUNCEOUT",
     "KXZIWEMENTION",
     "KXZM",
     "KXZMA",
@@ -15767,6 +15868,7 @@
     "METACRITICSTALKER2",
     "METADAP",
     "MICH",
+    "MICHIGANCOACH",
     "MICHTEMP",
     "MINNYC",
     "MINWAGE",
@@ -15779,6 +15881,7 @@
     "MOOREUS",
     "MORAESLEAVE",
     "MORTGAGEDEF",
+    "MSFTCEO",
     "MTA",
     "MURTHYMISSOURI",
     "NASDAQ100",
@@ -15793,6 +15896,7 @@
     "NETCHOICE",
     "NETFLIXRANK",
     "NETFLIXRANKMOVIE",
+    "NETFLIXRANKSHOW",
     "NETFLIXSUBS",
     "NETNEU",
     "NEURALINK",
@@ -15801,6 +15905,8 @@
     "NEWALBUMKANYE",
     "NEWALBUMKATYPERRY",
     "NEWALBUMKDOT",
+    "NEWCOACHLAL",
+    "NEWFLU",
     "NEWOUTBREAK-P",
     "NEWOUTBREAK-PHEIC",
     "NEWOUTBREAKPH5N1",
@@ -15826,6 +15932,7 @@
     "NOBELMED",
     "NOBELPHYSICS",
     "NONCOMPETEBAN",
+    "NPPC",
     "NPRCEOCHANGE",
     "NPRDEFUND",
     "NWEST",
@@ -15880,6 +15987,7 @@
     "POPVOTE",
     "POPVOTEDJTAK",
     "POPVOTEDJTAL",
+    "POPVOTEDJTFL",
     "POPVOTEDJTIA",
     "POPVOTEDJTMO",
     "POPVOTEDJTMS",
@@ -15906,6 +16014,7 @@
     "POPVOTEMOVSMALL",
     "POPVOTEMOVSMALLER",
     "POPVOTEMOVWI",
+    "PORTLA",
     "POWELLLEAVE",
     "POWER",
     "PPISEMI",
@@ -15922,11 +16031,13 @@
     "PRESPARTYAR",
     "PRESPARTYAZ",
     "PRESPARTYCA",
+    "PRESPARTYCO",
     "PRESPARTYCT",
     "PRESPARTYDC",
     "PRESPARTYDE",
     "PRESPARTYFL",
     "PRESPARTYFULL",
+    "PRESPARTYGA",
     "PRESPARTYHI",
     "PRESPARTYIA",
     "PRESPARTYID",
@@ -15966,6 +16077,7 @@
     "PRESPARTYSTATE-AZ",
     "PRESPARTYSTATE-GA",
     "PRESPARTYSTATE-MI",
+    "PRESPARTYSTATE-NC",
     "PRESPARTYSTATE-NV",
     "PRESPARTYSTATE-PA",
     "PRESPARTYTN",
@@ -15976,6 +16088,7 @@
     "PRESPARTYWA",
     "PRESPARTYWI",
     "PRESPARTYWV",
+    "PRESPARTYWY",
     "PROLLS",
     "PS6",
     "RAINHOU",
@@ -16023,6 +16136,7 @@
     "RTBLITZ",
     "RTBORDERLANDS",
     "RTCHALLENGERS",
+    "RTCHRISTMASPAGEANT",
     "RTCIVIL",
     "RTCIVILWAR",
     "RTCOMPARISON",
@@ -16050,11 +16164,14 @@
     "RTKRAVEN",
     "RTMEGALOPOLIS",
     "RTMICKEY17",
+    "RTMUFASA",
+    "RTNIGHTBITCH",
     "RTNOSFERATU",
     "RTOBX",
     "RTQUIETPLACEDAYONE",
     "RTREAGAN",
     "RTREDONE",
+    "RTSMILE2",
     "RTSPEAKNOEVIL",
     "RTSPIDERVERSE3",
     "RTSYMPATH",
@@ -16062,6 +16179,7 @@
     "RTTHEBEAR",
     "RTTHEFALLGUY",
     "RTTHERINGSOFPOWER",
+    "RTTRANSFORMERSONE",
     "RTTRAP",
     "RTTWISTERS",
     "RTVENOM3",
@@ -16070,12 +16188,16 @@
     "RTWICKED",
     "RTWILDROBOT",
     "RTWITCHERS4",
+    "RTYOUNGWOMANANDTHESEA",
     "RUBLE",
     "SAG",
     "SAGAWARDACTO",
+    "SAGAWARDACTR",
     "SAGAWARDENSEMBLE",
     "SAGAWARDSUPACTO",
     "SAGAWARDSUPACTR",
+    "SALTX",
+    "SCASE-MARCH2020",
     "SCHLNYC",
     "SCHLSF",
     "SCOTREF",
@@ -16094,17 +16216,21 @@
     "SENATEAL",
     "SENATEAR",
     "SENATEAZ",
+    "SENATECA",
     "SENATECO",
     "SENATECT",
     "SENATEDE",
     "SENATEFL",
     "SENATEFLS",
     "SENATEGA",
+    "SENATEHI",
     "SENATEIA",
     "SENATEID",
     "SENATEIL",
     "SENATEIN",
     "SENATEKS",
+    "SENATEKY",
+    "SENATELA",
     "SENATEMA",
     "SENATEMD",
     "SENATEME",
@@ -16136,6 +16262,7 @@
     "SENATEPARTY-MT",
     "SENATEPARTY-NE",
     "SENATEPARTY-NV",
+    "SENATEPARTY-OH",
     "SENATEPARTY-PA",
     "SENATEPARTY-TX",
     "SENATEPARTY-WI",
@@ -16180,6 +16307,7 @@
     "SLOAN",
     "SNOW",
     "SNOWCHIM",
+    "SNOWNY",
     "SNOWNYM",
     "SOFIMEMBERS",
     "SOFR",
@@ -16223,12 +16351,15 @@
     "TIKTOKBAN",
     "TIKTOKCOURT",
     "TIKTOKSELL",
+    "TIKTOKUMG",
     "TIME",
     "TIPPINGPOINT",
     "TNOTE",
     "TNOTED",
+    "TNOTEW",
     "TOP20",
     "TOPALBUM",
+    "TOPALBUMBYARI",
     "TOPALBUMBYBEY",
     "TOPALBUMBYBILLIE",
     "TOPALBUMBYDONTOLIVER",
@@ -16243,6 +16374,8 @@
     "TOPALBUMJCOLE",
     "TOPALBUMRECORD",
     "TOPALBUMRECORDY",
+    "TOPALBUMROCKY",
+    "TOPALBUMSABRINA",
     "TOPALBUMUSHER",
     "TOPALBUMYE",
     "TOPALBUMYEAR",
@@ -16255,6 +16388,7 @@
     "TOPSONGRECORDIHSH",
     "TOPSONGRECORDPPP",
     "TOPSONGRECORDY",
+    "TOPTEN",
     "TORNADO",
     "TRAVELWARN",
     "TRDBAN",
@@ -16288,6 +16422,7 @@
     "USICA",
     "USTESTSMATH",
     "USTESTSREADING",
+    "VACCINEW",
     "VANRATE",
     "VANRATEMC",
     "VANRATEMW",
@@ -16314,6 +16449,7 @@
     "WEALTHY",
     "WEBB",
     "WEEKND",
+    "WEIGHTDRUGS",
     "WEIGHTDRUGSQ",
     "WEWORKCEO",
     "WGA",
@@ -16331,16 +16467,16 @@
     "ZYNBAN"
   ],
   "metrics": {
-    "chunk_bytes": 5189,
+    "chunk_bytes": 32979,
     "completed": false,
-    "cumulative_chunk_bytes": 10272898,
-    "cumulative_rows_written": 484490,
-    "elapsed_seconds": 253.066,
-    "events_skipped_by_sampling": 706,
-    "markets_kept": 156,
-    "markets_skipped_by_sampling": 0,
-    "requests_made": 1657,
-    "rows_written": 153,
+    "cumulative_chunk_bytes": 10305877,
+    "cumulative_rows_written": 487603,
+    "elapsed_seconds": 959.145,
+    "events_skipped_by_sampling": 2997,
+    "markets_kept": 3136,
+    "markets_skipped_by_sampling": 3,
+    "requests_made": 6242,
+    "rows_written": 3113,
     "stopped_early": "Kalshi HTTP 429 after retries"
   },
   "series": {
@@ -207164,6 +207300,16 @@
         "cursor": ""
       }
     },
+    "KXVOUGHTCOUNT": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXVPBREAKS": {
       "historical": {
         "complete": true,
@@ -207205,6 +207351,16 @@
       }
     },
     "KXVRASCOTUSVOTE": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXVREV": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -207356,6 +207512,16 @@
         "cursor": ""
       }
     },
+    "KXVTPERMITS": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXVTPRIMARY": {
       "historical": {
         "complete": true,
@@ -207427,6 +207593,16 @@
       }
     },
     "KXVZMENTION": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXVZREV": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -207796,6 +207972,26 @@
         "cursor": ""
       }
     },
+    "KXWASHUAPPS": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWASHURATE": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWASTATEHOME": {
       "historical": {
         "complete": true,
@@ -207836,6 +208032,16 @@
         "cursor": ""
       }
     },
+    "KXWATECHEMP": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWATSONRNC": {
       "historical": {
         "complete": true,
@@ -207866,7 +208072,107 @@
         "cursor": ""
       }
     },
+    "KXWAUSEDHMC": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWAUSEDTM": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWAVE41025": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWAVE41115": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWAVE41117": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWAVE42099": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWAVE44065": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWAVE44091": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWAVE44097": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWAVE46029": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWAVE46237": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -207896,7 +208202,77 @@
         "cursor": ""
       }
     },
+    "KXWAVEBARNEGAT": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWAVEBLOCKISLAND": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWAVECOLUMBIABAR": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWAVEDIAMONDSHOALS": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWAVENYHARBOR": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWAVERINCON": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWAVESCRIPPS": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWAVESFBAR": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -207986,12 +208362,28 @@
         "cursor": ""
       }
     },
+    "KXWAYMOFREEWAYSTATE": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWAYMOLEAVELA": {
       "historical": {
         "complete": true,
         "cursor": ""
       },
       "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWBBALLTEAMUSA": {
+      "events": {
         "complete": true,
         "cursor": ""
       }
@@ -208124,6 +208516,18 @@
         "cursor": ""
       }
     },
+    "KXWBCHR": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWBCKS": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWBCLIGHTWEIGHTTITLE": {
       "events": {
         "complete": true,
@@ -208228,6 +208632,12 @@
         "cursor": ""
       }
     },
+    "KXWC1H": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWC1HBTTS": {
       "events": {
         "complete": true,
@@ -208247,6 +208657,34 @@
       },
       "selected_events": {
         "KXWC1HSPREAD-26JUN11MEXRSA": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        }
+      }
+    },
+    "KXWC1HTOTAL": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      },
+      "selected_events": {
+        "KXWC1HTOTAL-26JUN25TUNNED": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
+        "KXWC1HTOTAL-26JUN26CPVKSA": {
           "historical": {
             "complete": true,
             "cursor": ""
@@ -208710,6 +209148,12 @@
         "cursor": ""
       }
     },
+    "KXWCGOALIEGOAL": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWCGOALIEPEN": {
       "events": {
         "complete": true,
@@ -208729,6 +209173,12 @@
       }
     },
     "KXWCGOALSALLOWED": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWCGOALSTREAK": {
       "events": {
         "complete": true,
         "cursor": ""
@@ -208872,6 +209322,18 @@
         "cursor": ""
       }
     },
+    "KXWCMATCHUP": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWCMBAPPEGOALLEADER": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWCMENTION": {
       "historical": {
         "complete": true,
@@ -208980,6 +209442,12 @@
         "cursor": ""
       }
     },
+    "KXWCPLAY": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWCPLAYERGOALS": {
       "events": {
         "complete": true,
@@ -209057,6 +209525,12 @@
       }
     },
     "KXWCSHOT": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWCSOA": {
       "events": {
         "complete": true,
         "cursor": ""
@@ -209358,6 +209832,16 @@
         "cursor": ""
       }
     },
+    "KXWCVIEWERSHIP": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWCW": {
       "events": {
         "complete": true,
@@ -209554,6 +210038,16 @@
         "cursor": ""
       }
     },
+    "KXWEEKSNUM200": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWEFMENTION": {
       "historical": {
         "complete": true,
@@ -209601,6 +210095,16 @@
       }
     },
     "KXWELLEPS": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWELLREV": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -209756,7 +210260,49 @@
         "cursor": ""
       }
     },
+    "KXWGA": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWGLG": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWGLGGAME": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWH": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWHA": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWHATIWANT": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -209926,7 +210472,67 @@
         "cursor": ""
       }
     },
+    "KXWHENGOLD": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWHENGOLDHIT": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWHENPYTHWTI": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWHENSILVER": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWHENSILVERHIT": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWHENWTI": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWHENWTIHIT": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -210086,6 +210692,26 @@
         "cursor": ""
       }
     },
+    "KXWHR": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWHRLAST": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWHRTOP5": {
       "historical": {
         "complete": true,
@@ -210210,6 +210836,16 @@
         "cursor": ""
       }
     },
+    "KXWILCOJUDGE": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWILDCATCLOSE": {
       "historical": {
         "complete": true,
@@ -210251,6 +210887,16 @@
       }
     },
     "KXWIMEDICAIDEXP": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWIMFGEMP": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -210302,6 +210948,26 @@
         "cursor": ""
       }
     },
+    "KXWINDSPEEDBOS": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWINDSPEEDCHI": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWINDSPEEDNYC": {
       "historical": {
         "complete": true,
@@ -210322,7 +210988,27 @@
         "cursor": ""
       }
     },
+    "KXWING": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWINGA": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWINNIPEGCENTRE": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -210354,6 +211040,22 @@
         "cursor": ""
       }
     },
+    "KXWINSTREAKOKC": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWINTERPARKCLOSE": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWINTERPARKOPEN": {
       "historical": {
         "complete": true,
@@ -210364,7 +211066,27 @@
         "cursor": ""
       }
     },
+    "KXWIPRIMARY": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWIRTWREPEAL": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWISCOGOP": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -210404,7 +211126,27 @@
         "cursor": ""
       }
     },
+    "KXWISTATEHOME": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWISTATELEG": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWISUPRTURNOUT": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -210580,6 +211322,12 @@
         "cursor": ""
       }
     },
+    "KXWMENSINGLES": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWMT": {
       "historical": {
         "complete": true,
@@ -210601,6 +211349,16 @@
       }
     },
     "KXWMTCC": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWMTCCD": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -211272,6 +212030,44 @@
         "cursor": ""
       }
     },
+    "KXWNBA4QSPREAD": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      },
+      "selected_events": {
+        "KXWNBA4QSPREAD-26JUL05DALTOR": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
+        "KXWNBA4QSPREAD-26JUL15GSIND": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
+        "KXWNBA4QSPREAD-26JUL19CONNPHX": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        }
+      }
+    },
     "KXWNBA4QTOTAL": {
       "events": {
         "complete": true,
@@ -211530,6 +212326,12 @@
         "cursor": ""
       }
     },
+    "KXWNBADRAFTPICK": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWNBADRAFTTOP3": {
       "events": {
         "complete": true,
@@ -211709,6 +212511,12 @@
       }
     },
     "KXWNBAMVP": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWNBANEXTCOACH": {
       "events": {
         "complete": true,
         "cursor": ""
@@ -212102,6 +212910,12 @@
         "cursor": ""
       }
     },
+    "KXWNBAWEST1": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWNBAWINS": {
       "events": {
         "complete": true,
@@ -212114,6 +212928,24 @@
         "cursor": ""
       }
     },
+    "KXWNBLGAME": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      },
+      "selected_events": {
+        "KXWNBLGAME-26DEC030300SOULIG": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        }
+      }
+    },
     "KXWO": {
       "events": {
         "complete": true,
@@ -212121,6 +212953,12 @@
       }
     },
     "KXWO-ALPSKI": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWO-BIATH": {
       "events": {
         "complete": true,
         "cursor": ""
@@ -212259,6 +213097,12 @@
       }
     },
     "KXWOBIATH": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWOBOB": {
       "events": {
         "complete": true,
         "cursor": ""
@@ -212438,6 +213282,18 @@
         "cursor": ""
       }
     },
+    "KXWORLDCHESSSPREAD": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWORLDCHESSTIEBREAK": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWORLDCUPHALFTIME": {
       "historical": {
         "complete": true,
@@ -212554,6 +213410,26 @@
         "cursor": ""
       }
     },
+    "KXWRAPPEDGLOBAL": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWRAPPEDUS": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWRECSS": {
       "historical": {
         "complete": true,
@@ -212587,6 +213463,12 @@
       }
     },
     "KXWSAL": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWSBLGAME": {
       "events": {
         "complete": true,
         "cursor": ""
@@ -213048,6 +213930,12 @@
         }
       }
     },
+    "KXWTACOMPETE": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWTADDF": {
       "events": {
         "complete": true,
@@ -213161,6 +214049,12 @@
       }
     },
     "KXWTAFINALS": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWTAFINALSQUAL": {
       "events": {
         "complete": true,
         "cursor": ""
@@ -214204,6 +215098,12 @@
         "cursor": ""
       }
     },
+    "KXWTGLMATCH": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWTI": {
       "historical": {
         "complete": true,
@@ -214472,6 +215372,16 @@
         }
       }
     },
+    "KXWTIHIGHM": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWTIHIGHY": {
       "historical": {
         "complete": true,
@@ -214493,6 +215403,16 @@
       }
     },
     "KXWTILOWM": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWTILOWY": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -214574,8 +215494,12 @@
     },
     "KXWTIW": {
       "historical": {
-        "complete": false,
-        "cursor": "CgsI5MywogYQsJzkOxIQV1RJVy0yM01BWTA1LVQ3MA"
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
       }
     },
     "KXWTIWHEN": {
@@ -214722,7 +215646,37 @@
         "cursor": ""
       }
     },
+    "KXWYSTATEHOME": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWYSTATELEG": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWYSUPREMECOURT": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWYUNEMPLOW": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -214822,6 +215776,16 @@
         "cursor": ""
       }
     },
+    "KXXIAICEOMEET": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXXIAOMISHARE": {
       "historical": {
         "complete": true,
@@ -214833,6 +215797,16 @@
       }
     },
     "KXXILEAVEUS": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXXINDIA": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -215972,10 +216946,120 @@
     },
     "KXXRPD": {
       "events": {
-        "complete": false,
-        "cursor": "CgYIzPrQzAYSEEtYWFJQRC0yNkZFQjE3MDU"
+        "complete": true,
+        "cursor": ""
       },
       "selected_events": {
+        "KXXRPD-25DEC0212": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
+        "KXXRPD-25DEC0312": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
+        "KXXRPD-25DEC1210": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
+        "KXXRPD-25DEC2015": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
+        "KXXRPD-25NOV0216": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
+        "KXXRPD-25NOV0221": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
+        "KXXRPD-25NOV0514": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
+        "KXXRPD-25NOV2214": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
+        "KXXRPD-25NOV2314": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
+        "KXXRPD-25NOV2513": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
+        "KXXRPD-25NOV2913": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
         "KXXRPD-26APR0900": {
           "historical": {
             "complete": true,
@@ -216096,6 +217180,46 @@
             "cursor": ""
           }
         },
+        "KXXRPD-26FEB0405": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
+        "KXXRPD-26FEB0501": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
+        "KXXRPD-26FEB0518": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
+        "KXXRPD-26FEB1213": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
         "KXXRPD-26FEB2411": {
           "historical": {
             "complete": true,
@@ -216107,6 +217231,76 @@
           }
         },
         "KXXRPD-26FEB2614": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
+        "KXXRPD-26JAN0110": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
+        "KXXRPD-26JAN1600": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
+        "KXXRPD-26JAN1700": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
+        "KXXRPD-26JAN1711": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
+        "KXXRPD-26JAN1718": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
+        "KXXRPD-26JAN1805": {
+          "historical": {
+            "complete": true,
+            "cursor": ""
+          },
+          "live": {
+            "complete": true,
+            "cursor": ""
+          }
+        },
+        "KXXRPD-26JAN3120": {
           "historical": {
             "complete": true,
             "cursor": ""
@@ -216498,6 +217692,12 @@
         "cursor": ""
       }
     },
+    "KXXRPMAXH": {
+      "events": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXXRPMAXM": {
       "historical": {
         "complete": true,
@@ -216524,6 +217724,12 @@
         "cursor": ""
       },
       "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXXRPMINH": {
+      "events": {
         "complete": true,
         "cursor": ""
       }
@@ -216628,6 +217834,16 @@
         "cursor": ""
       }
     },
+    "KXYEARLOWATL": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXYEARLOWBOS": {
       "historical": {
         "complete": true,
@@ -216639,6 +217855,16 @@
       }
     },
     "KXYEARLOWCHI": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXYEARLOWDC": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -216679,6 +217905,16 @@
       }
     },
     "KXYEARLOWNYC": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXYEARLOWOKC": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -216748,7 +217984,27 @@
         "cursor": ""
       }
     },
+    "KXYORKTONBY": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXYOSEMITEEXCHANGE": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXYOU": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -217124,6 +218380,16 @@
         "cursor": ""
       }
     },
+    "KXZACHARIAOUT": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXZACHARIAROLE": {
       "historical": {
         "complete": true,
@@ -217304,6 +218570,16 @@
         "cursor": ""
       }
     },
+    "KXZELDINCOUNT": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXZELENSKYNETANYAHU": {
       "historical": {
         "complete": true,
@@ -217364,6 +218640,16 @@
         "cursor": ""
       }
     },
+    "KXZELENSKYYRESIGN": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXZERORATE": {
       "historical": {
         "complete": true,
@@ -217395,6 +218681,16 @@
       }
     },
     "KXZIDESAMTINIB": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXZINIANNOUNCEOUT": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -217966,6 +219262,16 @@
         "cursor": ""
       }
     },
+    "MICHIGANCOACH": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "MICHTEMP": {
       "historical": {
         "complete": true,
@@ -218077,6 +219383,16 @@
       }
     },
     "MORTGAGEDEF": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "MSFTCEO": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -218222,6 +219538,16 @@
         "cursor": ""
       }
     },
+    "NETFLIXRANKSHOW": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "NETFLIXSUBS": {
       "historical": {
         "complete": true,
@@ -218293,6 +219619,26 @@
       }
     },
     "NEWALBUMKDOT": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "NEWCOACHLAL": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "NEWFLU": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -218543,6 +219889,16 @@
       }
     },
     "NONCOMPETEBAN": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "NPPC": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -219092,6 +220448,16 @@
         "cursor": ""
       }
     },
+    "POPVOTEDJTFL": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "POPVOTEDJTIA": {
       "historical": {
         "complete": true,
@@ -219352,6 +220718,16 @@
         "cursor": ""
       }
     },
+    "PORTLA": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "POWELLLEAVE": {
       "historical": {
         "complete": true,
@@ -219512,6 +220888,16 @@
         "cursor": ""
       }
     },
+    "PRESPARTYCO": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "PRESPARTYCT": {
       "historical": {
         "complete": true,
@@ -219553,6 +220939,16 @@
       }
     },
     "PRESPARTYFULL": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "PRESPARTYGA": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -219952,6 +221348,16 @@
         "cursor": ""
       }
     },
+    "PRESPARTYSTATE-NC": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "PRESPARTYSTATE-NV": {
       "historical": {
         "complete": true,
@@ -220043,6 +221449,16 @@
       }
     },
     "PRESPARTYWV": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "PRESPARTYWY": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -220522,6 +221938,16 @@
         "cursor": ""
       }
     },
+    "RTCHRISTMASPAGEANT": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "RTCIVIL": {
       "historical": {
         "complete": true,
@@ -220792,6 +222218,26 @@
         "cursor": ""
       }
     },
+    "RTMUFASA": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "RTNIGHTBITCH": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "RTNOSFERATU": {
       "historical": {
         "complete": true,
@@ -220833,6 +222279,16 @@
       }
     },
     "RTREDONE": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "RTSMILE2": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -220903,6 +222359,16 @@
       }
     },
     "RTTHERINGSOFPOWER": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "RTTRANSFORMERSONE": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -220992,6 +222458,16 @@
         "cursor": ""
       }
     },
+    "RTYOUNGWOMANANDTHESEA": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "RUBLE": {
       "historical": {
         "complete": true,
@@ -221022,6 +222498,16 @@
         "cursor": ""
       }
     },
+    "SAGAWARDACTR": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "SAGAWARDENSEMBLE": {
       "historical": {
         "complete": true,
@@ -221043,6 +222529,26 @@
       }
     },
     "SAGAWARDSUPACTR": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "SALTX": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "SCASE-MARCH2020": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -221232,6 +222738,16 @@
         "cursor": ""
       }
     },
+    "SENATECA": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "SENATECO": {
       "historical": {
         "complete": true,
@@ -221292,6 +222808,16 @@
         "cursor": ""
       }
     },
+    "SENATEHI": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "SENATEIA": {
       "historical": {
         "complete": true,
@@ -221333,6 +222859,26 @@
       }
     },
     "SENATEKS": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "SENATEKY": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "SENATELA": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -221643,6 +223189,16 @@
       }
     },
     "SENATEPARTY-NV": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "SENATEPARTY-OH": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -222092,6 +223648,16 @@
         "cursor": ""
       }
     },
+    "SNOWNY": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "SNOWNYM": {
       "historical": {
         "complete": true,
@@ -222522,6 +224088,16 @@
         "cursor": ""
       }
     },
+    "TIKTOKUMG": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "TIME": {
       "historical": {
         "complete": true,
@@ -222562,6 +224138,16 @@
         "cursor": ""
       }
     },
+    "TNOTEW": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "TOP20": {
       "historical": {
         "complete": true,
@@ -222573,6 +224159,16 @@
       }
     },
     "TOPALBUM": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "TOPALBUMBYARI": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -222722,6 +224318,26 @@
         "cursor": ""
       }
     },
+    "TOPALBUMROCKY": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "TOPALBUMSABRINA": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "TOPALBUMUSHER": {
       "historical": {
         "complete": true,
@@ -222833,6 +224449,16 @@
       }
     },
     "TOPSONGRECORDY": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "TOPTEN": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -223172,6 +224798,16 @@
         "cursor": ""
       }
     },
+    "VACCINEW": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "VANRATE": {
       "historical": {
         "complete": true,
@@ -223423,6 +225059,16 @@
       }
     },
     "WEEKND": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "WEIGHTDRUGS": {
       "historical": {
         "complete": true,
         "cursor": ""
