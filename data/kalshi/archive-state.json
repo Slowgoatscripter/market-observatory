@@ -16467,16 +16467,16 @@
     "ZYNBAN"
   ],
   "metrics": {
-    "chunk_bytes": 32979,
+    "chunk_bytes": 260,
     "completed": false,
-    "cumulative_chunk_bytes": 10305877,
+    "cumulative_chunk_bytes": 10306137,
     "cumulative_rows_written": 487603,
-    "elapsed_seconds": 959.145,
-    "events_skipped_by_sampling": 2997,
-    "markets_kept": 3136,
-    "markets_skipped_by_sampling": 3,
-    "requests_made": 6242,
-    "rows_written": 3113,
+    "elapsed_seconds": 315.431,
+    "events_skipped_by_sampling": 0,
+    "markets_kept": 0,
+    "markets_skipped_by_sampling": 0,
+    "requests_made": 2214,
+    "rows_written": 0,
     "stopped_early": "Kalshi HTTP 429 after retries"
   },
   "series": {
