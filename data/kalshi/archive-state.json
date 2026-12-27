@@ -15372,7 +15372,11 @@
     "KXWINDSORWEST",
     "KXWINDSPEEDBOS",
     "KXWINDSPEEDCHI",
+    "KXWINDSPEEDDAL",
+    "KXWINDSPEEDLV",
+    "KXWINDSPEEDMIN",
     "KXWINDSPEEDNYC",
+    "KXWINDSPEEDSEA",
     "KXWINDSPEEDSFO",
     "KXWING",
     "KXWINGA",
@@ -16469,13 +16473,13 @@
   "metrics": {
     "chunk_bytes": 260,
     "completed": false,
-    "cumulative_chunk_bytes": 10306657,
+    "cumulative_chunk_bytes": 10306917,
     "cumulative_rows_written": 487603,
-    "elapsed_seconds": 115.891,
+    "elapsed_seconds": 224.625,
     "events_skipped_by_sampling": 0,
     "markets_kept": 0,
     "markets_skipped_by_sampling": 0,
-    "requests_made": 917,
+    "requests_made": 1525,
     "rows_written": 0,
     "stopped_early": "Kalshi HTTP 429 after retries"
   },
@@ -210968,7 +210972,47 @@
         "cursor": ""
       }
     },
+    "KXWINDSPEEDDAL": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWINDSPEEDLV": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWINDSPEEDMIN": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWINDSPEEDNYC": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWINDSPEEDSEA": {
       "historical": {
         "complete": true,
         "cursor": ""
