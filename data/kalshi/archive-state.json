@@ -14992,6 +14992,7 @@
     "KXVOTESTEFANIK",
     "KXVOTESWEDEN",
     "KXVOTETARIFFS",
+    "KXVOTETRUMPIMPEACH",
     "KXVOTETULSI",
     "KXVOTINGBILL",
     "KXVOUGHTCOUNT",
@@ -15020,6 +15021,7 @@
     "KXVULTURES",
     "KXVZ",
     "KXVZA",
+    "KXVZEARN",
     "KXVZEPS",
     "KXVZMENTION",
     "KXVZREV",
@@ -15289,6 +15291,7 @@
     "KXWENA",
     "KXWENBACONATOR",
     "KXWENCC",
+    "KXWENEARN",
     "KXWEPFUNDEND",
     "KXWEUROBASKETGAME",
     "KXWEUROCUPGAME",
@@ -15380,6 +15383,7 @@
     "KXWINDSPEEDSFO",
     "KXWING",
     "KXWINGA",
+    "KXWINGEARN",
     "KXWINNIPEGCENTRE",
     "KXWINNIPEGMAYOR",
     "KXWINSTREAKHOUMLB10",
@@ -15400,6 +15404,7 @@
     "KXWITKOFFRUSSIA",
     "KXWITKOFFVISITQATAR",
     "KXWITREASURER",
+    "KXWJC",
     "KXWK",
     "KXWKA",
     "KXWKBLGAME",
@@ -15818,6 +15823,7 @@
     "KXZIWEMENTION",
     "KXZM",
     "KXZMA",
+    "KXZMEARN",
     "KXZMMENTION",
     "KXZS",
     "KXZSA",
@@ -16473,13 +16479,13 @@
   "metrics": {
     "chunk_bytes": 260,
     "completed": false,
-    "cumulative_chunk_bytes": 10307957,
+    "cumulative_chunk_bytes": 10308217,
     "cumulative_rows_written": 487603,
-    "elapsed_seconds": 197.513,
-    "events_skipped_by_sampling": 0,
+    "elapsed_seconds": 276.719,
+    "events_skipped_by_sampling": 1,
     "markets_kept": 0,
     "markets_skipped_by_sampling": 0,
-    "requests_made": 1495,
+    "requests_made": 2028,
     "rows_written": 0,
     "stopped_early": "Kalshi HTTP 429 after retries"
   },
@@ -207284,6 +207290,16 @@
         "cursor": ""
       }
     },
+    "KXVOTETRUMPIMPEACH": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXVOTETULSI": {
       "historical": {
         "complete": true,
@@ -207577,6 +207593,16 @@
       }
     },
     "KXVZA": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXVZEARN": {
       "historical": {
         "complete": true,
         "cursor": ""
@@ -210158,6 +210184,16 @@
         "cursor": ""
       }
     },
+    "KXWENEARN": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWEPFUNDEND": {
       "historical": {
         "complete": true,
@@ -211052,6 +211088,16 @@
         "cursor": ""
       }
     },
+    "KXWINGEARN": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXWINNIPEGCENTRE": {
       "historical": {
         "complete": true,
@@ -211236,6 +211282,12 @@
         "cursor": ""
       },
       "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXWJC": {
+      "events": {
         "complete": true,
         "cursor": ""
       }
@@ -218765,6 +218817,16 @@
       }
     },
     "KXZMA": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXZMEARN": {
       "historical": {
         "complete": true,
         "cursor": ""
