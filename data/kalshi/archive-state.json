@@ -16479,13 +16479,13 @@
   "metrics": {
     "chunk_bytes": 260,
     "completed": false,
-    "cumulative_chunk_bytes": 10308217,
+    "cumulative_chunk_bytes": 10308477,
     "cumulative_rows_written": 487603,
-    "elapsed_seconds": 276.719,
-    "events_skipped_by_sampling": 1,
+    "elapsed_seconds": 399.881,
+    "events_skipped_by_sampling": 0,
     "markets_kept": 0,
     "markets_skipped_by_sampling": 0,
-    "requests_made": 2028,
+    "requests_made": 3024,
     "rows_written": 0,
     "stopped_early": "Kalshi HTTP 429 after retries"
   },
