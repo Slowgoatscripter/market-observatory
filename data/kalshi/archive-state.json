@@ -15795,6 +15795,7 @@
     "KXZAKARIAMENTION",
     "KXZAMBIAASSEMBLY",
     "KXZAMBIAPRES",
+    "KXZDARSENATE",
     "KXZEC",
     "KXZEC15M",
     "KXZECD",
@@ -15807,6 +15808,7 @@
     "KXZECMINMON",
     "KXZECMINY",
     "KXZECY",
+    "KXZELDINCONF",
     "KXZELDINCOUNT",
     "KXZELENSKYNETANYAHU",
     "KXZELENSKYPUTIN",
@@ -16479,13 +16481,13 @@
   "metrics": {
     "chunk_bytes": 260,
     "completed": false,
-    "cumulative_chunk_bytes": 10310037,
+    "cumulative_chunk_bytes": 10310297,
     "cumulative_rows_written": 487603,
-    "elapsed_seconds": 238.396,
+    "elapsed_seconds": 127.065,
     "events_skipped_by_sampling": 0,
     "markets_kept": 0,
     "markets_skipped_by_sampling": 0,
-    "requests_made": 1864,
+    "requests_made": 1054,
     "rows_written": 0,
     "stopped_early": "Kalshi HTTP 429 after retries"
   },
@@ -218566,6 +218568,16 @@
         "cursor": ""
       }
     },
+    "KXZDARSENATE": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
     "KXZEC": {
       "events": {
         "complete": true,
@@ -218657,6 +218669,16 @@
       }
     },
     "KXZECY": {
+      "historical": {
+        "complete": true,
+        "cursor": ""
+      },
+      "live": {
+        "complete": true,
+        "cursor": ""
+      }
+    },
+    "KXZELDINCONF": {
       "historical": {
         "complete": true,
         "cursor": ""
